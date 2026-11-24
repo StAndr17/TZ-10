@@ -53,10 +53,12 @@ export class Signup {
             },
         ];
 
+        const that = this;
+
         this.processElement = document.getElementById('process');
         this.processElement.onclick = function (e) {
             e.preventDefault();
-            // that.processForm();
+            that.processForm();
         }
 
     }
@@ -172,20 +174,20 @@ export class Signup {
                     lastName: lastName,
                     email: email,
                     password: password,
-                    repeat: repeat,
+                    // repeat: repeat,
                 });
                 if (result) {
-                    if (result.error || !result.accessToken || !result.refreshToken || !result.fullName
-                        || !result.userId) {
+                    if (result.error) {
                         throw new Error(result.message);
                     }
 
-                    Auth.setTokens(result.accessToken, result.refreshToken);
-                    Auth.setUserInfo({
-                        fullName: result.fullName,
-                        userId: result.userId
-                    })
-                    location.href = '#/choice';
+                    location.href = '#/login';
+                    // Auth.setTokens(result.accessToken, result.refreshToken);
+                    // Auth.setUserInfo({
+                    //     fullName: result.fullName,
+                    //     userId: result.userId
+                    // })
+                    // location.href = '#/choice';
                 }
 
             } catch (error) {

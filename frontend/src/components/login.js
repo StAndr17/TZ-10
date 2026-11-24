@@ -1,5 +1,5 @@
 import {CustomHttp} from "../services/custom-http";
-import config from "../../config/config";
+import config from "../../config/config.js";
 
 export class Login {
 
@@ -37,7 +37,7 @@ export class Login {
         this.processElement = document.getElementById('login-process');
         this.processElement.onclick = function (e) {
             e.preventDefault();
-            // that.processForm();
+            that.processForm();
         }
 
     }
@@ -103,18 +103,22 @@ export class Login {
                     password: password,
                 });
                 if (result) {
-                    if (result.error || !result.accessToken || !result.refreshToken || !result.fullName
-                        || !result.userId) {
+                    if (result.error) {
                         throw new Error(result.message);
-                    }
+                    } 
 
-                    Auth.setTokens(result.accessToken, result.refreshToken);
-                    Auth.setUserInfo({
-                        fullName: result.fullName,
-                        userId: result.userId
-                    })
-                    location.href = '#/choice';
-                }
+                    document.getElementById('login-process').onclick = function(e) {
+                    location.href = '#/main';
+                    }
+                    
+
+                    // Auth.setTokens(result.accessToken, result.refreshToken);
+                    // Auth.setUserInfo({
+                    //     fullName: result.fullName,
+                    //     userId: result.userId
+                    // })
+                    // location.href = '#/choice';
+                } 
 
             } catch (error) {
                 console.log(error);
