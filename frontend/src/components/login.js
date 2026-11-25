@@ -1,5 +1,6 @@
 import {CustomHttp} from "../services/custom-http";
 import config from "../../config/config.js";
+import {Signup} from "./signup";
 
 export class Login {
 
@@ -95,22 +96,26 @@ export class Login {
         const email = loginForm[0].value;
         const password = loginForm[1].value;
 
-
         if (this.validateField()) {
             try {
                 const result = await CustomHttp.request(config.host + '/login', 'POST', {
                     email: email,
                     password: password,
                 });
+                result.serverError = 'Error user is not exist';
                 if (result) {
                     if (result.error) {
-                        throw new Error(result.message);
-                    } 
-
-                    document.getElementById('login-process').onclick = function(e) {
-                    location.href = '#/main';
+                        throw new Error(result.serverError);
+                    } else {
+                        location.href = '#/main';
                     }
-                    
+
+                    if (Login.result === Signup.result) {
+                        result.serverError = 'Error user already exists';
+                        throw new Error(result.serverError);
+                    } else {
+                        location.href = '#/main';
+                    }
 
                     // Auth.setTokens(result.accessToken, result.refreshToken);
                     // Auth.setUserInfo({
@@ -118,7 +123,7 @@ export class Login {
                     //     userId: result.userId
                     // })
                     // location.href = '#/choice';
-                } 
+                }
 
             } catch (error) {
                 console.log(error);
