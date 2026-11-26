@@ -9,6 +9,7 @@ import {editCategoryRashodi} from "./components/edit-category-rashodi.js";
 import {editDohodiRashodi} from "./components/edit-dohodi-rashodi.js";
 import {DohodiAndRashodi} from "./components/dohodi-and-rashodi.js";
 import {CreateDohodiRashodi} from "./components/create-dohodi-rashodi.js";
+import {Auth} from "./services/auth.js";
 
 
 
@@ -136,6 +137,9 @@ export class Router {
     async openRoute() {
         const urlRoute = window.location.hash.split('?')[0];
 
+        document.getElementById('logout').onclick = function (e) {
+            window.location.href = '#/signup';
+        }
 
         const newRoute = this.routes.find(item => {
             return item.route === urlRoute;
@@ -144,6 +148,17 @@ export class Router {
         if (!newRoute) {
             window.location.href = '#/';
             return;
+        }
+
+        const userInfo = Auth.getUserInfo();
+        const accessToken = localStorage.getItem(Auth.accessTokenKey);
+
+        if (userInfo && accessToken) {
+            this.profileElement.style.display = 'flex';
+            this.profileFullNameElement.innerText = userInfo.fullName;
+        } else {
+            this.profileElement.style.display = 'none';
+            window.location.href = '#/login';
         }
 
         this.contentElement.innerHTML =

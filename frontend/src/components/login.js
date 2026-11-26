@@ -1,6 +1,6 @@
 import {CustomHttp} from "../services/custom-http";
 import config from "../../config/config.js";
-import {Signup} from "./signup";
+import {Auth} from "../services/auth.js";
 
 export class Login {
 
@@ -107,22 +107,16 @@ export class Login {
                     if (result.error) {
                         throw new Error(result.serverError);
                     } else {
+
+                        Auth.setTokens(result.accessToken, result.refreshToken);
+                        Auth.setUserInfo({
+                            fullName: result.fullName,
+                            userId: result.userId
+                        })
+
                         location.href = '#/main';
                     }
 
-                    if (Login.result === Signup.result) {
-                        result.serverError = 'Error user already exists';
-                        throw new Error(result.serverError);
-                    } else {
-                        location.href = '#/main';
-                    }
-
-                    // Auth.setTokens(result.accessToken, result.refreshToken);
-                    // Auth.setUserInfo({
-                    //     fullName: result.fullName,
-                    //     userId: result.userId
-                    // })
-                    // location.href = '#/choice';
                 }
 
             } catch (error) {
