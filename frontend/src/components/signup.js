@@ -172,7 +172,7 @@ export class Signup {
                 const result = await CustomHttp.request(config.host + '/signup', 'POST', {
                     name: name,
                     lastName: lastName,
-                    email: email,
+                    email: email.toLowerCase(),
                     password: password,
                     // repeat: repeat,
                 });

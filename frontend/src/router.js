@@ -134,12 +134,21 @@ export class Router {
         ]
     }
 
+    async loadTemplate(newRoute) {
+        this.contentElement.innerHTML =
+            await fetch(newRoute.template).then(response => response.text());
+        this.stylesElement.setAttribute('href', newRoute.styles);
+        this.titleElement.innerText = newRoute.title;
+
+        newRoute.load()
+    }
+
     async openRoute() {
         const urlRoute = window.location.hash.split('?')[0];
 
-        document.getElementById('logout').onclick = function (e) {
-            window.location.href = '#/signup';
-        }
+        // document.getElementById('logout').onclick = function (e) {
+        //     window.location.href = '#/signup';
+        // }
 
         const newRoute = this.routes.find(item => {
             return item.route === urlRoute;
@@ -150,24 +159,25 @@ export class Router {
             return;
         }
 
+        if (newRoute.route === '#/login' || newRoute.route === '#/signup') {
+            this.loadTemplate(newRoute)
+            return;
+        }
+
         const userInfo = Auth.getUserInfo();
         const accessToken = localStorage.getItem(Auth.accessTokenKey);
 
         if (userInfo && accessToken) {
-            this.profileElement.style.display = 'flex';
-            this.profileFullNameElement.innerText = userInfo.fullName;
+            // this.profileElement.style.display = 'flex';
+            // this.profileFullNameElement.innerText = userInfo.fullName;
+            this.loadTemplate(newRoute).then(response => {
+                console.log(response);
+            });
         } else {
-            this.profileElement.style.display = 'none';
+            // this.profileElement.style.display = 'none';
             window.location.href = '#/login';
         }
 
-        this.contentElement.innerHTML =
-            await fetch(newRoute.template).then(response => response.text());
-        this.stylesElement.setAttribute('href', newRoute.styles);
-        this.titleElement.innerText = newRoute.title;
 
-
-
-        newRoute.load()
     }
 }
