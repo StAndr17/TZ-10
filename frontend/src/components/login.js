@@ -98,23 +98,12 @@ export class Login {
         const email = loginForm[0].value;
         const password = loginForm[1].value;
 
-        document.getElementById('not-allowed').onclick = function(e) {
-            if (!loginForm[1].value && !loginForm[0].value) {
-                alert ('Сначала введите логин и пароль');
-            }
-        }
 
         let userError = document.getElementById('user-error');
         userError.classList.remove('input-error-text');
         userError.textContent = ''
         loginForm[1].parentElement.classList.remove('input-group-error');
-        document.getElementById('login-process').onclick = function(e) {
-            if (!loginForm[1].value || !loginForm[0].value) {
-                userError.textContent = 'Неверный email или password';
-                userError.classList.add('input-error-text');
-                loginForm[1].parentElement.classList.add('input-group-error');
-            }
-        }
+
 
         if (this.validateField()) {
             try {
@@ -125,7 +114,12 @@ export class Login {
                 result.serverError = 'Error user is not exist';
                 if (result) {
                     if (result.error) {
-                        throw new Error(result.serverError);
+                        if (result.message === 'Invalid email or password') {
+                            userError.textContent = 'Неверный email или password';
+                            userError.classList.add('input-error-text');
+                            loginForm[1].parentElement.classList.add('input-group-error');
+                        }
+
                     } else {
 
                         Auth.setTokens(result.accessToken, result.refreshToken);
