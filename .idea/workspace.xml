@@ -14,7 +14,9 @@
       <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-category-dohodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-category-dohodi.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-category-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-category-rashodi.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-dohodi-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-dohodi-rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/login.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/router.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/router.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/templates/category-dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/category-dohodi.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/templates/category-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/category-rashodi.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/templates/create-dohodi-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/create-dohodi-rashodi.html" afterDir="false" />
@@ -165,6 +167,7 @@
       <workItem from="1795786781456" duration="1617000" />
       <workItem from="1795887474784" duration="2721000" />
       <workItem from="1796114300929" duration="1857000" />
+      <workItem from="1796138915392" duration="2006000" />
     </task>
     <servers />
   </component>

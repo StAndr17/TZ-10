@@ -54,7 +54,7 @@ export class Router {
                 route: '#/dohodi',
                 title: 'Доходы',
                 template: './templates/dohodi.html',
-                styles: '/cs/dohodi.css',
+                styles: '/css/dohodi.css',
                 load: () => {
                     new Dohodi();
                 }
@@ -149,6 +149,12 @@ export class Router {
         // document.getElementById('logout').onclick = function (e) {
         //     window.location.href = '#/signup';
         // }
+
+        if (urlRoute === '#/logout') {
+            await Auth.logout();
+            window.location.href = '#/';
+            return;
+        }
 
         const newRoute = this.routes.find(item => {
             return item.route === urlRoute;
