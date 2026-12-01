@@ -6,8 +6,25 @@
   <component name="ChangeListManager">
     <list default="true" id="b8c5c063-ad38-4d2b-9772-c765ea04058f" name="Changes" comment="body">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/login.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/services/custom-http.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/services/custom-http.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/category-dohodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/category-dohodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/category-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/category-rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/create-dohodi-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/create-dohodi-rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/dohodi-and-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/dohodi-and-rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/dohodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/dohodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-category-dohodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-category-dohodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-category-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-category-rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-dohodi-rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-dohodi-rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/rashodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/rashodi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/category-dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/category-dohodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/category-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/category-rashodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/create-dohodi-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/create-dohodi-rashodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/dohodi-and-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/dohodi-and-rashodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/dohodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/edit-category-dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/edit-category-dohodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/edit-category-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/edit-category-rashodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/edit-dohodi-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/edit-dohodi-rashodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/main.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/main.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/rashodi.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -147,6 +164,7 @@
       <workItem from="1795784178799" duration="1468000" />
       <workItem from="1795786781456" duration="1617000" />
       <workItem from="1795887474784" duration="2721000" />
+      <workItem from="1796114300929" duration="1857000" />
     </task>
     <servers />
   </component>
