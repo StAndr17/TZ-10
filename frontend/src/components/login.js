@@ -113,12 +113,11 @@ export class Login {
                 });
                 result.serverError = 'Error user is not exist';
                 if (result) {
-                    if (!result.error) {
+                    if (result.error) {
                         alert('Неверный email или password');
-                        // if (result.message === 'Invalid email or password') {
-                        //     userError.textContent = 'Неверный email или password';
-                        //     userError.classList.add('input-error-text');
-                        //     loginForm[1].parentElement.classList.add('input-group-error');
+                            userError.textContent = 'Неверный email или password';
+                            userError.classList.add('input-error-text');
+                            loginForm[1].parentElement.classList.add('input-group-error');
                         }
 
                     } else {
