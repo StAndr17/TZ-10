@@ -91,8 +91,6 @@ export class Login {
     }
 
 
-
-
     async processForm() {
         const loginForm = document.getElementById('login-form');
         const email = loginForm[0].value;
@@ -115,13 +113,9 @@ export class Login {
                 if (result) {
                     if (result.error) {
                         alert('Неверный email или password');
-                            userError.textContent = 'Неверный email или password';
-                            userError.classList.add('input-error-text');
-                            loginForm[1].parentElement.classList.add('input-group-error');
-                        }
-
+                        userError.textContent = 'Неверный email или password';
+                        userError.classList.add('input-error-text');
                     } else {
-
                         Auth.setTokens(result.accessToken, result.refreshToken);
                         Auth.setUserInfo({
                             fullName: result.fullName,
@@ -132,13 +126,16 @@ export class Login {
                     }
 
 
-
-            } catch (error) {
-                console.log(error);
+                }
             }
+            catch
+                (error)
+                {
+                    console.log(error);
+                }
+            }
+
+
         }
 
-
     }
-
-}
