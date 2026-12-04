@@ -58,6 +58,8 @@ export class Login {
         passwordError.textContent = ''
         loginForm[0].parentElement.classList.remove('input-group-error');
         loginForm[1].parentElement.classList.remove('input-group-error');
+        emailError.hide();
+        passwordError.hide();
 
         if (!loginForm[0].value.trim()) {
             emailError.textContent = 'Error email is empty';
@@ -102,6 +104,11 @@ export class Login {
         userError.textContent = ''
         loginForm[1].parentElement.classList.remove('input-group-error');
 
+        let existError = document.getElementById('exist-error');
+        existError.classList.remove('input-error-text');
+        existError.textContent = ''
+        loginForm[1].parentElement.classList.remove('input-group-error');
+
 
         if (this.validateField()) {
             try {
@@ -109,12 +116,26 @@ export class Login {
                     email: email.toLowerCase(),
                     password: password,
                 });
-                result.serverError = 'Error user is not exist';
                 if (result) {
                     if (result.error) {
-                        alert('Неверный email или password');
                         userError.textContent = 'Неверный email или password';
                         userError.classList.add('input-error-text');
+                    } else {
+                        Auth.setTokens(result.accessToken, result.refreshToken);
+                        Auth.setUserInfo({
+                            fullName: result.fullName,
+                            userId: result.userId
+                        })
+
+                        location.href = '#/main';
+                    }
+
+
+                }
+                if (!result) {
+                    if (result.error) {
+                        existError.textContent = 'Пользователь уже существует';
+                        existError.classList.add('input-error-text');
                     } else {
                         Auth.setTokens(result.accessToken, result.refreshToken);
                         Auth.setUserInfo({

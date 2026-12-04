@@ -145,10 +145,9 @@ export class Router {
 
     async openRoute() {
         const urlRoute = window.location.hash.split('?')[0];
-
-        // document.getElementById('logout').onclick = function (e) {
-        //     window.location.href = '#/signup';
-        // }
+        const userInfo = Auth.getUserInfo();
+        const accessToken = localStorage.getItem(Auth.accessTokenKey);
+        const isLogIn = userInfo && accessToken ? true : false;
 
         if (urlRoute === '#/logout') {
             await Auth.logout();
@@ -165,25 +164,19 @@ export class Router {
             return;
         }
 
-        if (newRoute.route === '#/login' || newRoute.route === '#/signup') {
-            this.loadTemplate(newRoute)
-            return;
-        }
-
-        const userInfo = Auth.getUserInfo();
-        const accessToken = localStorage.getItem(Auth.accessTokenKey);
-
-        if (userInfo && accessToken) {
-            // this.profileElement.style.display = 'flex';
-            // this.profileFullNameElement.innerText = userInfo.fullName;
-            this.loadTemplate(newRoute).then(response => {
-                console.log(response);
-            });
+        if (!isLogIn) {
+            if (newRoute.route === '#/login' || newRoute.route === '#/signup') {
+                this.loadTemplate(newRoute)
+            } else {
+                window.location.href = '#/login';
+            }
         } else {
-            // this.profileElement.style.display = 'none';
-            window.location.href = '#/login';
+            if (newRoute.route === '#/login' || newRoute.route === '#/signup') {
+                window.location.href = '#/';
+                return;
+            }
+           await this.loadTemplate(newRoute)
         }
-
 
     }
 }

@@ -89,6 +89,12 @@ export class Signup {
         form[2].parentElement.classList.remove('input-group-error');
         form[3].parentElement.classList.remove('input-group-error');
         form[4].parentElement.classList.remove('input-group-error');
+        nameError.hide();
+        lastNameError.hide();
+        emailError.hide();
+        passwordError.hide();
+        repeatPasswordError.hide();
+
 
 
         if (!form[0].value) {

@@ -6,22 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="b8c5c063-ad38-4d2b-9772-c765ea04058f" name="Changes" comment="body">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/main.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/category-dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/category-dohodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/category-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/category-rashodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/create-dohodi-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/create-dohodi-rashodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/dohodi-and-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/dohodi-and-rashodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/dohodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/edit-category-dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/edit-category-dohodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/edit-category-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/edit-category-rashodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/edit-dohodi-rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/edit-dohodi-rashodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/main.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/main.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/rashodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/rashodi.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/dist/templates/signup.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/dist/templates/signup.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/login.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/services/custom-http.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/services/custom-http.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/signup.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/signup.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/router.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/router.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/login.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -165,6 +153,7 @@
       <workItem from="1796138915392" duration="2006000" />
       <workItem from="1796222969192" duration="983000" />
       <workItem from="1796305757029" duration="1329000" />
+      <workItem from="1796401152338" duration="3816000" />
     </task>
     <servers />
   </component>
