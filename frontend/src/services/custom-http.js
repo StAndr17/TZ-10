@@ -37,7 +37,8 @@ export class CustomHttp {
                 }
             }
 
-            throw new Error(response.message);
+            const data = await response.json();
+            throw new Error(data.message);
         }
         return await response.json();
     }

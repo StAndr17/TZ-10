@@ -89,11 +89,11 @@ export class Signup {
         form[2].parentElement.classList.remove('input-group-error');
         form[3].parentElement.classList.remove('input-group-error');
         form[4].parentElement.classList.remove('input-group-error');
-        nameError.hide();
-        lastNameError.hide();
-        emailError.hide();
-        passwordError.hide();
-        repeatPasswordError.hide();
+        nameError.classList.remove('input-error-text', 'display:none');
+        lastNameError.classList.remove('input-error-text', 'display:none');
+        emailError.classList.remove('input-error-text', 'display:none');
+        passwordError.classList.remove('input-error-text', 'display:none');
+        repeatPasswordError.classList.remove('input-error-text', 'display:none');
 
 
 
@@ -182,18 +182,21 @@ export class Signup {
                     password: password,
                     // repeat: repeat,
                 });
-                if (result) {
+                if (!result) {
                     if (result.error) {
-                        throw new Error(result.message);
+                        existError.textContent = 'Пользователь уже существует';
+                        existError.classList.add('input-error-text');
+                    } else {
+                        Auth.setTokens(result.accessToken, result.refreshToken);
+                        Auth.setUserInfo({
+                            fullName: result.fullName,
+                            userId: result.userId
+                        })
+
+                        location.href = '#/main';
                     }
 
-                    location.href = '#/login';
-                    // Auth.setTokens(result.accessToken, result.refreshToken);
-                    // Auth.setUserInfo({
-                    //     fullName: result.fullName,
-                    //     userId: result.userId
-                    // })
-                    // location.href = '#/choice';
+
                 }
 
             } catch (error) {

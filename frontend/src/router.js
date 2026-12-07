@@ -20,7 +20,7 @@ export class Router {
         this.titleElement = document.getElementById('page-title');
         this.profileElement = document.getElementById('profile');
         this.profileFullNameElement = document.getElementById('profile-full-name');
-
+        this.sideBarElement = document.getElementById('sidebar');
 
         this.routes = [
             {
@@ -134,7 +134,10 @@ export class Router {
         ]
     }
 
-    async loadTemplate(newRoute) {
+    async loadTemplate(newRoute, showSidebar) {
+        if (!showSidebar) {
+            this.sideBarElement.remove();
+        }
         this.contentElement.innerHTML =
             await fetch(newRoute.template).then(response => response.text());
         this.stylesElement.setAttribute('href', newRoute.styles);
@@ -166,7 +169,7 @@ export class Router {
 
         if (!isLogIn) {
             if (newRoute.route === '#/login' || newRoute.route === '#/signup') {
-                this.loadTemplate(newRoute)
+                this.loadTemplate(newRoute, false)
             } else {
                 window.location.href = '#/login';
             }
@@ -175,7 +178,7 @@ export class Router {
                 window.location.href = '#/';
                 return;
             }
-           await this.loadTemplate(newRoute)
+           await this.loadTemplate(newRoute, true)
         }
 
     }

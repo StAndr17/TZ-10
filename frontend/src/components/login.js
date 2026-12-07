@@ -58,8 +58,8 @@ export class Login {
         passwordError.textContent = ''
         loginForm[0].parentElement.classList.remove('input-group-error');
         loginForm[1].parentElement.classList.remove('input-group-error');
-        emailError.hide();
-        passwordError.hide();
+        emailError.classList.remove('input-error-text', 'display:none');
+        passwordError.classList.remove('input-error-text', 'display:none');
 
         if (!loginForm[0].value.trim()) {
             emailError.textContent = 'Error email is empty';
