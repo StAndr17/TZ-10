@@ -31,52 +31,7 @@
 
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="./frontend/chart.js"></script>
 <script>
-    var xValues = ["Red", "Orange", "Yellow", "Green", "Blue"];
-    var yValues = [55, 49, 44, 24, 15];
-    var barColors = [
-        "red",
-        "orange",
-        "yellow",
-        "green",
-        "blue"
-    ];
 
-    const ctx1 = document.getElementById('pie-chart1');
-    const ctx2 = document.getElementById('pie-chart2');
-
-    new Chart("pie-chart1", {
-        type: "pie",
-        data: {
-            labels: xValues,
-            datasets: [{
-                backgroundColor: barColors,
-                data: yValues
-            }]
-        },
-        options: {
-            title: {
-                display: true,
-                text: "Доходы"
-            }
-        }
-    });
-
-    new Chart("pie-chart2", {
-        type: "pie",
-        data: {
-            labels: xValues,
-            datasets: [{
-                backgroundColor: barColors,
-                data: yValues
-            }]
-        },
-        options: {
-            title: {
-                display: true,
-                text: "Расходы"
-            }
-        }
-    });
 </script>

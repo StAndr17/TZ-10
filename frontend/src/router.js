@@ -12,7 +12,6 @@ import {CreateDohodiRashodi} from "./components/create-dohodi-rashodi.js";
 import {Auth} from "./services/auth.js";
 
 
-
 export class Router {
     constructor() {
         this.contentElement = document.getElementById('content');
