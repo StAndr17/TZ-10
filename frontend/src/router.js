@@ -10,6 +10,7 @@ import {editDohodiRashodi} from "./components/edit-dohodi-rashodi.js";
 import {DohodiAndRashodi} from "./components/dohodi-and-rashodi.js";
 import {CreateDohodiRashodi} from "./components/create-dohodi-rashodi.js";
 import {Auth} from "./services/auth.js";
+import {Main} from "./components/main.js";
 
 
 export class Router {
@@ -28,7 +29,7 @@ export class Router {
                 template: './templates/main.html',
                 styles: '/css/main.css',
                 load: () => {
-
+                    new Main();
                 }
             },
             {
