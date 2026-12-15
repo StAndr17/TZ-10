@@ -18,7 +18,7 @@ export class Dohodi {
     }
 
     async loadAllCategories() {
-        const result = await CustomHttp.request(config.host + '/dohodi', 'POST');
+        const result = await CustomHttp.request(config.host + '/:id', 'POST');
         if(result) {
             dohodi.forEach(item => {
                 const dohodTitle = document.createElement('h2');
@@ -31,7 +31,7 @@ export class Dohodi {
 
         let addCategory = document.getElementById('add-category');
         addCategory.onclick = function (e) {
-            location.href = "#/create-dohodi-rashodi.html"
+            location.href = "#/edit-category-dohodi.html"
         }
     }
 

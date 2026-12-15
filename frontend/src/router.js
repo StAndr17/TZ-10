@@ -135,9 +135,9 @@ export class Router {
     }
 
     async loadTemplate(newRoute, showSidebar) {
-        if (!showSidebar) {
-            this.sideBarElement.remove();
-        }
+        this.sideBarElement.classList.toggle('d-none', !showSidebar);
+        this.sideBarElement.classList.toggle('d-flex', showSidebar);
+
         this.contentElement.innerHTML =
             await fetch(newRoute.template).then(response => response.text());
         this.stylesElement.setAttribute('href', newRoute.styles);

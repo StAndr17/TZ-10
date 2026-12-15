@@ -185,7 +185,7 @@ export class Signup {
                     lastName: lastName,
                     email: email.toLowerCase(),
                     password: password,
-                    // repeat: repeat,
+                    passwordRepeat: repeat,
                 });
                 if (result) {
                     if (result.error) {
