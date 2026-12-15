@@ -13,16 +13,26 @@ export class Dohodi {
         this.removeButton.onclick = function (e) {
             this.block.classList.remove('block');
         }
+
+        this.loadAllCategories().then();
     }
 
-    const result = await CustomHttp.request(config.host + '/dohodi', 'POST');
-    if(result) {
-        dohodi.forEach(item => {
-            const dohodTitle = document.createElement('h2');
-            const dohodElement = document.createElement('div');
-            dohodElement.setAttribute('deposits', item.id);
-            this.dohodTitle.appendChild(dohodTitle);
-            this.dohodContent.appendChild(dohodElement);
-        })
+    async loadAllCategories() {
+        const result = await CustomHttp.request(config.host + '/dohodi', 'POST');
+        if(result) {
+            dohodi.forEach(item => {
+                const dohodTitle = document.createElement('h2');
+                const dohodElement = document.createElement('div');
+                dohodElement.setAttribute('deposits', item.id);
+                this.dohodTitle.appendChild(dohodTitle);
+                this.dohodContent.appendChild(dohodElement);
+            })
+        }
+
+        let addCategory = document.getElementById('add-category');
+        addCategory.onclick = function (e) {
+            location.href = "#/create-dohodi-rashodi.html"
+        }
     }
+
 }

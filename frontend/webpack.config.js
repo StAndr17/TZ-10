@@ -13,7 +13,7 @@ module.exports = {
     devServer: {
         static: '.dist',
         compress: true,
-        port: 9002,
+        port: 9003,
     },
     plugins: [
         new HtmlWebpackPlugin({

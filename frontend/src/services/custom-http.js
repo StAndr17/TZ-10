@@ -25,7 +25,7 @@ export class CustomHttp {
         if (response.status < 200 || response.status >= 300) {
             if (response.status === 401) {
                 const pathname = new URL(url).pathname;
-                if (method === 'POST' && pathname === '/api/login') {
+                if (method === 'POST' && pathname === '/login') {
                     return await response.json();
                 }
 

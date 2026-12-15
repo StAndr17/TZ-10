@@ -173,6 +173,11 @@ export class Signup {
         const password = form[3].value;
         const repeat = form[4].value;
 
+        let existError = document.getElementById('exist-error');
+        existError.classList.remove('input-error-text');
+        existError.textContent = ''
+        form[4].parentElement.classList.remove('input-group-error');
+
         if (this.validateField()) {
             try {
                 const result = await CustomHttp.request(config.host + '/signup', 'POST', {
@@ -182,7 +187,7 @@ export class Signup {
                     password: password,
                     // repeat: repeat,
                 });
-                if (!result) {
+                if (result) {
                     if (result.error) {
                         existError.textContent = 'Пользователь уже существует';
                         existError.classList.add('input-error-text');
@@ -195,8 +200,6 @@ export class Signup {
 
                         location.href = '#/main';
                     }
-
-
                 }
 
             } catch (error) {

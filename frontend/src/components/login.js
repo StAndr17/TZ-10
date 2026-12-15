@@ -132,7 +132,7 @@ export class Login {
 
 
                 }
-                if (!result) {
+                if (result) {
                     if (result.error) {
                         existError.textContent = 'Пользователь уже существует';
                         existError.classList.add('input-error-text');
