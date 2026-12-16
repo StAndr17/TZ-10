@@ -32,7 +32,7 @@ export class Dohodi {
 
         let addCategory = document.getElementById('add-category');
         addCategory.onclick = function (e) {
-            location.href = "#/edit-category-dohodi.html"
+            location.href = "#/editCategoryDohodi"
         }
     }
 

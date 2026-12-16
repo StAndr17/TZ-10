@@ -6,13 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="b8c5c063-ad38-4d2b-9772-c765ea04058f" name="Changes" comment="body">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/css/dohodi.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/css/dohodi.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/dohodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/dohodi.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/edit-category-dohodi.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/edit-category-dohodi.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/login.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/services/auth.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/services/auth.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/services/custom-http.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/services/custom-http.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/templates/dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/dohodi.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/templates/edit-category-dohodi.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/templates/edit-category-dohodi.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -174,6 +171,7 @@
       <workItem from="1797352768914" duration="2487000" />
       <workItem from="1797409012898" duration="381000" />
       <workItem from="1797414238192" duration="4218000" />
+      <workItem from="1797444231314" duration="2915000" />
     </task>
     <servers />
   </component>
