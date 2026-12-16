@@ -1,19 +1,20 @@
 import {CustomHttp} from "../services/custom-http";
 import config from "../../config/config";
-import Dohodi from "../frontend/src/components/dohodi.js"
 
-export class editCategoryDohodi extends Dohodi {
-    constructor(dohodi, dohodTitle,dohodContent) {
-        super(dohodTitle,dohodContent) {
+
+export class editCategoryDohodi  {
+    constructor() {
             this.dohodButton = null;
             this.dohodRemoveButton = null;
 
             this.createNewExpenseCategory();
-        }
     }
 
     async createNewExpenseCategory() {
-        const result = await CustomHttp.request(config.host + '/:id', 'POST');
+        const result = await CustomHttp.request(config.host + '/categories/income', 'POST' {
+            id: category.id,
+            title: category.title,
+        })
         if(result) {
             dohodi.forEach(item => {
                 const dohodTitle = document.createElement('h2');
@@ -28,11 +29,11 @@ export class editCategoryDohodi extends Dohodi {
         }
 
         this.dohodButton.onclick = function(e) {
-            router.post;
+
         }
 
         this.dohodRemoveButton.onclick = function(e) {
-            router.remove();
+            location.href = '#/dohodi';
         }
     }
 }

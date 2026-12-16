@@ -18,15 +18,16 @@ export class Dohodi {
     }
 
     async loadAllCategories() {
-        const result = await CustomHttp.request(config.host + '/:id', 'POST');
+        const result = await CustomHttp.request(config.host + '/categories/income', 'GET');
         if(result) {
-            dohodi.forEach(item => {
-                const dohodTitle = document.createElement('h2');
-                const dohodElement = document.createElement('div');
-                dohodElement.setAttribute('deposits', item.id);
-                this.dohodTitle.appendChild(dohodTitle);
-                this.dohodContent.appendChild(dohodElement);
-            })
+            console.log('result', result);
+            // dohodi.forEach(item => {
+            //     const dohodTitle = document.createElement('h2');
+            //     const dohodElement = document.createElement('div');
+            //     dohodElement.setAttribute('deposits', item.id);
+            //     this.dohodTitle.appendChild(dohodTitle);
+            //     this.dohodContent.appendChild(dohodElement);
+            // })
         }
 
         let addCategory = document.getElementById('add-category');

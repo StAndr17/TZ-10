@@ -121,33 +121,33 @@ export class Login {
                         userError.textContent = 'Неверный email или password';
                         userError.classList.add('input-error-text');
                     } else {
-                        Auth.setTokens(result.accessToken, result.refreshToken);
+                        Auth.setTokens(result.tokens.accessToken, result.tokens.refreshToken);
                         Auth.setUserInfo({
-                            fullName: result.fullName,
-                            userId: result.userId
+                            name: result.user.name,
+                            lastName: result.user.lastName,
+                            userId: result.user.id,
                         })
 
                         location.href = '#/main';
                     }
-
-
                 }
-                if (result) {
-                    if (result.error) {
-                        existError.textContent = 'Пользователь уже существует';
-                        existError.classList.add('input-error-text');
-                    } else {
-                        Auth.setTokens(result.accessToken, result.refreshToken);
-                        Auth.setUserInfo({
-                            fullName: result.fullName,
-                            userId: result.userId
-                        })
-
-                        location.href = '#/main';
-                    }
-
-
-                }
+                // if (result) {
+                //     if (result.error) {
+                //         existError.textContent = 'Пользователь уже существует';
+                //         existError.classList.add('input-error-text');
+                //     } else {
+                //         Auth.setTokens(result.tokens.accessToken, result.tokens.refreshToken);
+                //         Auth.setUserInfo({
+                //             name: result.user.name,
+                //             lastName: result.user.lastName,
+                //             userId: result.user.id
+                //         })
+                //
+                //         location.href = '#/main';
+                //     }
+                //
+                //
+                // }
             }
             catch
                 (error)
