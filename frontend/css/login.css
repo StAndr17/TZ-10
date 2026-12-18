@@ -36,6 +36,11 @@ body {
     color: red;
 }
 
+.input-access-text {
+    font-family: Roboto-Regular, sans-serif;
+    color: green;
+}
+
 .input-group-error {
 border: 1px solid red;
 }

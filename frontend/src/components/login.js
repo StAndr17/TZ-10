@@ -109,6 +109,11 @@ export class Login {
         existError.textContent = ''
         loginForm[1].parentElement.classList.remove('input-group-error');
 
+        let accessLoginText = document.getElementById('access-login');
+        accessLoginText.classList.remove('input-access-text');
+        accessLoginText.textContent = ''
+        loginForm[1].parentElement.classList.remove('input-group-error');
+
 
         if (this.validateField()) {
             try {
@@ -127,6 +132,8 @@ export class Login {
                             lastName: result.user.lastName,
                             userId: result.user.id,
                         })
+                        accessLoginText.textContent = 'Добро пожаловать на страницу';
+                        accessLoginText.classList.add('input-access-text');
 
                         location.href = '#/main';
                     }

@@ -3,3 +3,7 @@ input::placeholder {
     font-size: 15px;
     color: #6C757D;
 }
+
+.input-error-text {
+    color: red;
+}

@@ -178,6 +178,11 @@ export class Signup {
         existError.textContent = ''
         form[4].parentElement.classList.remove('input-group-error');
 
+        let accessText = document.getElementById('access');
+        accessText.classList.remove('input-access-text');
+        accessText.textContent = ''
+        form[4].parentElement.classList.remove('input-group-error');
+
         if (this.validateField()) {
             try {
                 const result = await CustomHttp.request(config.host + '/signup', 'POST', {
@@ -197,6 +202,9 @@ export class Signup {
                             fullName: result.fullName,
                             userId: result.userId
                         })
+
+                        accessText.textContent = 'Добро пожаловать на страницу';
+                        accessText.classList.add('input-access-text');
 
                         location.href = '#/main';
                     }
