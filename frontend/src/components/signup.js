@@ -178,10 +178,6 @@ export class Signup {
         existError.textContent = ''
         form[4].parentElement.classList.remove('input-group-error');
 
-        let accessText = document.getElementById('access');
-        accessText.classList.remove('input-access-text');
-        accessText.textContent = ''
-        form[4].parentElement.classList.remove('input-group-error');
 
         if (this.validateField()) {
             try {
@@ -194,8 +190,8 @@ export class Signup {
                 });
                 if (result) {
                     if (result.error) {
-                        existError.textContent = 'Пользователь уже существует';
-                        existError.classList.add('input-error-text');
+                        // existError.textContent = 'Пользователь уже существует';
+                        // existError.classList.add('input-error-text');
                     } else {
                         Auth.setTokens(result.accessToken, result.refreshToken);
                         Auth.setUserInfo({
@@ -203,15 +199,14 @@ export class Signup {
                             userId: result.userId
                         })
 
-                        accessText.textContent = 'Добро пожаловать на страницу';
-                        accessText.classList.add('input-access-text');
-
                         location.href = '#/main';
                     }
                 }
 
             } catch (error) {
                 console.log(error);
+                existError.textContent = 'Пользователь уже существует';
+                existError.classList.add('input-error-text');
             }
         }
 

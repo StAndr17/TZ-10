@@ -7,6 +7,7 @@ export class Dohodi {
 
         this.removeButton = document.getElementById('remove');
         this.block = document.getElementsByClassName('block');
+        this.categoryContainer = document.getElementById('category-container');
 
         this.removeButton.onclick = function (e) {
             this.block.classList.remove('block');
@@ -28,32 +29,44 @@ export class Dohodi {
                 dohodInnerElement.className = 'block border rounded dohodi-option-text pt-3 ps-4 pb-5 pe-3';
 
                 const dohodTitle = document.createElement('h2');
-                dohodTitle.textContent = item.result;
+                dohodTitle.textContent = item.title;
 
                 const dohodButtonElement = document.createElement('div');
+                dohodButtonElement.className = 'd-flex gap-3'
 
                 const dohodButton = document.createElement('button');
-                dohodButton.className = 'btn-success';
+                dohodButton.className = 'btn btn-success';
                 dohodButton.innerText = 'Редактировать';
                 const dohodRemoveButton = document.createElement('button');
-                dohodRemoveButton.className = 'btn-danger';
+                dohodRemoveButton.className = 'btn btn-danger';
                 dohodRemoveButton.innerText = 'Удалить';
+                dohodRemoveButton.id = 'delete-button';
 
                 dohodButtonElement.appendChild(dohodButton);
                 dohodButtonElement.appendChild(dohodRemoveButton);
                 dohodInnerElement.appendChild(dohodTitle);
                 dohodInnerElement.appendChild(dohodButtonElement);
                 dohodMainElement.appendChild(dohodInnerElement);
-                // dohodInnerElement.appendChild(dohodInnerElement);
-                // dohodButtonElement.appendChild(dohodButtonElement);
-                // dohodButton.appendChild(dohodButton);
-                // dohodRemoveButton.appendChild(dohodRemoveButton);
+                this.categoryContainer.appendChild(dohodMainElement);
             })
         }
 
         let addCategory = document.getElementById('add-category');
         addCategory.onclick = function (e) {
             location.href = "#/editCategoryDohodi"
+        }
+    }
+
+    async deleteCategory(){
+        const deleteCategory = await CustomHttp.request(config.host + '/categories/income', 'DELETE');
+
+        dohodRemoveButton.id.onclick = function(e) {
+            dohodMainElement.className.remove('col-12 col-md-6 col-lg-4');
+            dohodInnerElement.className.remove('block border rounded dohodi-option-text pt-3 ps-4 pb-5 pe-3');
+            dohodInnerElement.className.remove('block border rounded dohodi-option-text pt-3 ps-4 pb-5 pe-3');
+            dohodTitle.remove('h2');
+            dohodButton.className.remove('btn btn-success');
+            dohodRemoveButton.className.remove('btn btn-danger');
         }
     }
 

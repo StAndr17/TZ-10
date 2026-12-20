@@ -47,21 +47,6 @@ export class editCategoryDohodi {
                 title: this.categoryInput.value.trim(),
             })
             if (result) {
-                // const dohodElement = document.createElement('div');
-                //
-                // const dohodButton = document.createElement('button');
-                // dohodButton.className = 'btn-success';
-                // dohodButton.innerText = 'Редактировать';
-                // const dohodRemoveButton = document.createElement('button');
-                // dohodRemoveButton.className = 'btn-danger';
-                // dohodRemoveButton.innerText = 'Удалить';
-                //
-                // dohodElement.appendChild(dohodButton);
-                // dohodElement.appendChild(dohodRemoveButton);
-                //
-                // dohodElement.appendChild(dohodElement);
-                // dohodButton.appendChild(dohodButton);
-
                 location.href = '#/dohodi';
             }
 
