@@ -45,32 +45,72 @@
                     </a>
                 </li>
             </ul>
-            <div class="dropdown">
-                <button class="btn dropdown-toggle bg-primary text-white" type="button" data-bs-toggle="dropdown"
-                        aria-expanded="false">
-                    Категории
-                </button>
-                <ul class="dropdown-menu">
-                    <li><a href="/#/dohodi" class="dropdown-item" href="#">Доходы</a></li>
-                    <li><a href="/#/rashodi" class="dropdown-item" href="#">Расходы</a></li>
-                </ul>
+            <div class="categories-card bg-white">
+                <div class="categories-header bg-primary text-white px-3 py-3 d-flex justify-content-between align-items-center"
+                         data-bs-toggle="collapse"
+                         data-bs-target="#categoriesCollapse"
+                         aria-expanded="true"
+                         aria-controls="categoriesCollapse">
+                    <span class="fs-5">Категории</span>
+                    <i class="bi bi-chevron-down chevron"></i>
+                </div>
+                <div class="collapse show" id="categoriesCollapse">
+                    <div class="btn-group-vertical w-100" role="group">
+                        <input type="radio" class="btn-check" name="category" id="income" autocomplete="off" checked>
+                        <label class="btn btn-outline-primary border-0 rounded-0 py-3 fs-5 text-start" for="income">
+                            Доходы
+                        </label>
+                        <input type="radio" class="btn-check" name="category" id="expense" autocomplete="off">
+                        <label class="btn btn-outline-primary border-0 rounded-0 py-3 fs-5 text-start" for="expense">
+                            Расходы
+                        </label>
+                    </div>
+                </div>
             </div>
+<!--            <div class="dropdown">-->
+<!--                <button class="btn dropdown-toggle bg-primary text-white" type="button" data-bs-toggle="dropdown"-->
+<!--                        aria-expanded="false">-->
+<!--                    Категории-->
+<!--                </button>-->
+<!--                <ul class="dropdown-menu">-->
+<!--                    <li><a href="/#/dohodi" class="dropdown-item" href="#">Доходы</a></li>-->
+<!--                    <li><a href="/#/rashodi" class="dropdown-item" href="#">Расходы</a></li>-->
+<!--                </ul>-->
+<!--            </div>-->
         </div>
         <div class="d-flex flex-column justify-content-between">
             <div>
                 <a href="/#/logout" id="logout" class="mt-4 mb-2 btn bg-primary text-white w-100">Выйти</a>
             </div>
-            <div>
-                <div class="aside-text mt-153">Баланс: <span class="price-text">500$</span></div>
-                <div class="d-flex align-items-center gap-4">
-                    <svg width="16" class="border border-1 rounded-circle mt-2 ml-2 mr-2 mb-2" height="16"
-                         viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M8 8C9.06087 8 10.0783 7.57857 10.8284 6.82843C11.5786 6.07828 12 5.06087 12 4C12 2.93913 11.5786 1.92172 10.8284 1.17157C10.0783 0.421427 9.06087 0 8 0C6.93913 0 5.92172 0.421427 5.17157 1.17157C4.42143 1.92172 4 2.93913 4 4C4 5.06087 4.42143 6.07828 5.17157 6.82843C5.92172 7.57857 6.93913 8 8 8V8ZM10.6667 4C10.6667 4.70724 10.3857 5.38552 9.88562 5.88562C9.38552 6.38572 8.70724 6.66667 8 6.66667C7.29276 6.66667 6.61448 6.38572 6.11438 5.88562C5.61428 5.38552 5.33333 4.70724 5.33333 4C5.33333 3.29276 5.61428 2.61448 6.11438 2.11438C6.61448 1.61428 7.29276 1.33333 8 1.33333C8.70724 1.33333 9.38552 1.61428 9.88562 2.11438C10.3857 2.61448 10.6667 3.29276 10.6667 4V4ZM16 14.6667C16 16 14.6667 16 14.6667 16H1.33333C1.33333 16 0 16 0 14.6667C0 13.3333 1.33333 9.33333 8 9.33333C14.6667 9.33333 16 13.3333 16 14.6667ZM14.6667 14.6613C14.6653 14.3333 14.4613 13.3467 13.5573 12.4427C12.688 11.5733 11.052 10.6667 8 10.6667C4.94667 10.6667 3.312 11.5733 2.44267 12.4427C1.53867 13.3467 1.336 14.3333 1.33333 14.6613H14.6667Z"
-                              fill="#6C757D"/>
-                    </svg>
-                    <span class="aside-text">Roman Chernov</span>
+            <div class="dropdown">
+                <div class="profile-trigger" data-bs-toggle="dropdown" aria-expanded="false">
+                    <picture class="avatar">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"/>
+                        </svg>
+                    </picture>
+                    <span class="name">Roman Chernov</span>
                 </div>
+                <ul class="dropdown-menu dropdown-menu-end mt-2">
+                    <li>
+                        <button class="dropdown-item text-danger" type="button"
+                                data-bs-toggle="modal" data-bs-target="#logoutModal">
+                            Выйти
+                        </button>
+                    </li>
+                </ul>
             </div>
+<!--            <div>-->
+<!--                <div class="aside-text mt-153">Баланс: <span class="price-text">500$</span></div>-->
+<!--                <div class="d-flex align-items-center gap-4">-->
+<!--                    <svg width="16" class="border border-1 rounded-circle mt-2 ml-2 mr-2 mb-2" height="16"-->
+<!--                         viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">-->
+<!--                        <path d="M8 8C9.06087 8 10.0783 7.57857 10.8284 6.82843C11.5786 6.07828 12 5.06087 12 4C12 2.93913 11.5786 1.92172 10.8284 1.17157C10.0783 0.421427 9.06087 0 8 0C6.93913 0 5.92172 0.421427 5.17157 1.17157C4.42143 1.92172 4 2.93913 4 4C4 5.06087 4.42143 6.07828 5.17157 6.82843C5.92172 7.57857 6.93913 8 8 8V8ZM10.6667 4C10.6667 4.70724 10.3857 5.38552 9.88562 5.88562C9.38552 6.38572 8.70724 6.66667 8 6.66667C7.29276 6.66667 6.61448 6.38572 6.11438 5.88562C5.61428 5.38552 5.33333 4.70724 5.33333 4C5.33333 3.29276 5.61428 2.61448 6.11438 2.11438C6.61448 1.61428 7.29276 1.33333 8 1.33333C8.70724 1.33333 9.38552 1.61428 9.88562 2.11438C10.3857 2.61448 10.6667 3.29276 10.6667 4V4ZM16 14.6667C16 16 14.6667 16 14.6667 16H1.33333C1.33333 16 0 16 0 14.6667C0 13.3333 1.33333 9.33333 8 9.33333C14.6667 9.33333 16 13.3333 16 14.6667ZM14.6667 14.6613C14.6653 14.3333 14.4613 13.3467 13.5573 12.4427C12.688 11.5733 11.052 10.6667 8 10.6667C4.94667 10.6667 3.312 11.5733 2.44267 12.4427C1.53867 13.3467 1.336 14.3333 1.33333 14.6613H14.6667Z"-->
+<!--                              fill="#6C757D"/>-->
+<!--                    </svg>-->
+<!--                    <span class="aside-text">Roman Chernov</span>-->
+<!--                </div>-->
+<!--            </div>-->
         </div>
 
     </aside>

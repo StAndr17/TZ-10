@@ -49,6 +49,12 @@ ul li a:hover svg path {
     font-family: Roboto-Medium,sans-serif;
 }
 
+.span-text span {
+    font-family: Roboto-Medium,sans-serif;
+    text-decoration: underline;
+    color: #6C757D;
+}
+
 .date-text {
     color: #6C757D;
 }
@@ -72,4 +78,53 @@ button {
 .dropdown-menu .dropdown-item:hover {
     background: #0D6EFD;
     color: #ffffff;
+}
+
+.categories-card {
+    width: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+.categories-header {
+    cursor: pointer;
+    user-select: none;
+}
+.categories-header[aria-expanded="false"]
+.chevron {
+    transform: rotate(-90deg);
+}
+.chevron {
+    transition: transform .2s ease;
+}
+
+.profile-trigger {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+.profile-trigger:hover .name {
+    color: #0d6efd;
+}
+.avatar {
+    width: 48px;
+    height: 48px;
+    background: #e9ecef;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #6c757d;
+    font-size: 24px;
+}
+.name {
+    color: #1a365d;
+    font-weight: 600;
+    font-size: 18px;
+    margin: 0;
+}
+.dropdown-menu {
+    width: 140px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
