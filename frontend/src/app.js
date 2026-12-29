@@ -5,6 +5,10 @@ class App {
         this.router = new Router();
         window.addEventListener('DOMContentLoaded', this.handleRouteChanging.bind(this));
         window.addEventListener('popstate', this.handleRouteChanging.bind(this));
+
+        document.getElementById('logout').onclick = function() {
+            window.location.href = '/#/logout'
+        }
     }
 
     handleRouteChanging() {
