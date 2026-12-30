@@ -9,6 +9,15 @@ class App {
         document.getElementById('logout').onclick = function() {
             window.location.href = '/#/logout'
         }
+
+        document.getElementById('dohodi').onclick = function() {
+            window.location.href = '/#/dohodi'
+        }
+
+        document.getElementById('rashodi').onclick = function() {
+            window.location.href = '/#/rashodi'
+        }
+
     }
 
     handleRouteChanging() {

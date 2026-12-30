@@ -78,9 +78,15 @@ img {
     color: #6C757D;
 }
 
-.active {
+.active{
     background: #0D6EFD;
     border-radius: 9px;
+}
+
+.active .aside-text {
     color: #ffffff;
+}
+
+.active svg path {
     fill: #ffffff;
 }
